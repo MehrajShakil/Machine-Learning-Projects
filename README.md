@@ -10,9 +10,7 @@ This repository contains various machine learning projects demonstrating differe
 
 Each project is organized in its own isolated folder with its own dependencies and configuration:
 
-- `project_1/` - [Project description]
-- `project_2/` - [Project description]
-- `project_3/` - [Project description]
+- `Predict_Traffic_Volume/` - Predictive modeling for traffic volume forecasting using regression models including Linear Regression, Decision Tree Regressor, and Random Forest Regressor
 
 ## Requirements
 
@@ -46,21 +44,16 @@ pip install -r requirements.txt
 ## Project Structure
 
 ```
-├── project_1/
-│   ├── data/              # Project-specific datasets
-│   ├── models/            # Project-specific trained models
-│   ├── notebooks/         # Project-specific Jupyter notebooks
+├── Predict_Traffic_Volume/
+│   ├── data/              # Raw and processed datasets
+│   ├── models/            # Trained regression models
+│   ├── notebooks/         # Jupyter notebooks for EDA and experiments
 │   ├── src/               # Project source code
+│   │   ├── data_processing.py
+│   │   ├── models.py
+│   │   └── visualization.py
 │   ├── README.md          # Project documentation
 │   └── requirements.txt   # Project dependencies
-│
-├── project_2/
-│   ├── data/
-│   ├── models/
-│   ├── notebooks/
-│   ├── src/
-│   ├── README.md
-│   └── requirements.txt
 │
 ├── README.md              # Main repository documentation
 └── .gitignore             # Git ignore rules
